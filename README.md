@@ -1,5 +1,7 @@
 # 嗨，我是张子涵（Stan）
 
+![STM32 串口启动动画，依次显示 GPIO、PWM、ADC 和 FreeRTOS 启动日志](assets/stm32-boot.gif)
+
 我在学习嵌入式开发，主要用 **C** 写单片机程序，最近在做 **STM32 外设、步进电机控制和 FreeRTOS** 练习。
 
 ![C](https://img.shields.io/badge/C-34568B?logo=c&logoColor=white)
