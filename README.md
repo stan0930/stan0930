@@ -18,4 +18,4 @@
 | C++ | [HTTP 服务器](https://github.com/stan0930/lzh/tree/main/scr) | 包含 epoll 事件循环、线程池和异步日志。 |
 | Go | [Go 编程练习](https://github.com/stan0930/Golang-Study) | 包含 goroutine、channel、TCP/UDP 和 Gin 示例。 |
 
-[邮件联系](mailto:trzrzzh@icloud.com)
+**联系邮箱**：[trzrzzh@icloud.com](mailto:trzrzzh@icloud.com)
