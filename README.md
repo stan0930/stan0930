@@ -1,6 +1,6 @@
 # 嗨，我是Stan
 
-[![STM32 步进电机回零示意动画，滑台触发光电开关后回零，再移动 80 mm 停止](assets/stm32-stepper-homing.gif)](https://github.com/stan0930/STM32F405RGT6_and_STM32G0B1CBT6/tree/main/010_motor_go_to_zero)
+![PID 电机转速闭环仿真，展示超调、负载扰动和 PWM 补偿](assets/pid-motor-control.gif)
 
 我在学习嵌入式开发，主要用 **C** 写 **STM32** 和 **ESP32-C3** 程序，做过步进电机控制和指纹门锁项目。
 
