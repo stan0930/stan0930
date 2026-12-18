@@ -1,4 +1,4 @@
-# 嗨，我是张子涵（Stan）
+# 嗨，我是Stan
 
 ![STM32 串口启动动画，依次显示 GPIO、PWM、ADC 和 FreeRTOS 启动日志](assets/stm32-boot.gif)
 
